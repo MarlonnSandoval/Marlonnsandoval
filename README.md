@@ -15,7 +15,7 @@
 - Trabajando con **Angular 16, Python, Playwright y Apache Superset API**
 - Aprendiendo cada día más sobre **arquitectura web, UX/UI y Data Engineering**
 <p>
-📍 Lima, Perú |📫 Contáctame: **marlonnsandoval@gmail.com**
+📍 Lima, Perú |📫 Contáctame: <strong> marlonnsandoval@gmail.com </strong>
 </p>
 ---
 
